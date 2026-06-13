@@ -1,0 +1,8 @@
+# Sample crontab to start the AI news web app at 07:00 Asia/Ho_Chi_Minh every day.
+# Install with: crontab /path/to/crontab_sample.txt
+
+# Use TZ to ensure the job runs at Vietnam time regardless of system timezone
+TZ=Asia/Ho_Chi_Minh
+
+# Run the wrapper script at 07:00 every day and append stdout/stderr to cron.log
+0 7 * * * /Users/hieupham/Documents/Study_AI/vn_stock_tool/start_web_app.sh >> /Users/hieupham/Documents/Study_AI/vn_stock_tool/cron.log 2>&1
